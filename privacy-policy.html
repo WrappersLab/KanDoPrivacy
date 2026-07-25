@@ -1,0 +1,433 @@
+<title>KanDo — Privacy Policy</title>
+<style>
+  :root {
+    --bg:        #F4F7FC;
+    --surface:   #E8EDF5;
+    --border:    #CDD5E0;
+    --text-1:    #0D1B2E;
+    --text-2:    #445568;
+    --text-3:    #8A9BAE;
+    --accent:    #2560C8;
+    --accent-bg: #E1EAFB;
+    --radius:    10px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg:        #09141F;
+      --surface:   #102032;
+      --border:    #1A3050;
+      --text-1:    #C6D8EE;
+      --text-2:    #6A90B0;
+      --text-3:    #3D607E;
+      --accent:    #5BA0F0;
+      --accent-bg: #0D2540;
+    }
+  }
+  :root[data-theme="light"] {
+    --bg:        #F4F7FC;
+    --surface:   #E8EDF5;
+    --border:    #CDD5E0;
+    --text-1:    #0D1B2E;
+    --text-2:    #445568;
+    --text-3:    #8A9BAE;
+    --accent:    #2560C8;
+    --accent-bg: #E1EAFB;
+  }
+  :root[data-theme="dark"] {
+    --bg:        #09141F;
+    --surface:   #102032;
+    --border:    #1A3050;
+    --text-1:    #C6D8EE;
+    --text-2:    #6A90B0;
+    --text-3:    #3D607E;
+    --accent:    #5BA0F0;
+    --accent-bg: #0D2540;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text-1);
+    font-size: 15px;
+    line-height: 1.72;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  .page {
+    max-width: 660px;
+    margin: 0 auto;
+    padding: 52px 28px 100px;
+  }
+
+  /* ── Header ───────────────────────────────────────── */
+
+  .doc-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding-bottom: 36px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 44px;
+  }
+
+  .app-icon {
+    width: 52px;
+    height: 52px;
+    background: var(--accent);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .app-icon svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .header-text h1 {
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    color: var(--text-1);
+    line-height: 1.3;
+  }
+
+  .header-text .meta {
+    font-size: 13px;
+    color: var(--text-3);
+    margin-top: 3px;
+    letter-spacing: 0.01em;
+  }
+
+  /* ── Intro ───────────────────────────────────────── */
+
+  .intro {
+    font-size: 15px;
+    color: var(--text-2);
+    margin-bottom: 44px;
+    padding-bottom: 44px;
+    border-bottom: 1px solid var(--border);
+    line-height: 1.75;
+  }
+
+  /* ── Sections ────────────────────────────────────── */
+
+  .section {
+    padding-bottom: 40px;
+    margin-bottom: 40px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .section:last-of-type {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+
+  .eyebrow {
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 9px;
+  }
+
+  h2 {
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--text-1);
+    margin-bottom: 14px;
+    text-wrap: balance;
+    line-height: 1.35;
+  }
+
+  p {
+    color: var(--text-2);
+    margin-bottom: 12px;
+  }
+
+  p:last-child { margin-bottom: 0; }
+
+  a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  a:hover { text-decoration: underline; }
+
+  /* ── List ────────────────────────────────────────── */
+
+  ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 14px;
+  }
+
+  ul:last-child { margin-bottom: 0; }
+
+  ul li {
+    color: var(--text-2);
+    padding-left: 18px;
+    position: relative;
+  }
+
+  ul li::before {
+    content: '';
+    position: absolute;
+    left: 5px;
+    top: 11px;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: var(--text-3);
+  }
+
+  ul li strong {
+    color: var(--text-1);
+    font-weight: 550;
+  }
+
+  /* ── Notice box ─────────────────────────────────── */
+
+  .notice {
+    background: var(--accent-bg);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    padding: 13px 16px;
+    margin: 16px 0;
+  }
+
+  .notice p {
+    font-size: 14px;
+    margin-bottom: 0;
+  }
+
+  /* ── Table ──────────────────────────────────────── */
+
+  .table-wrap { overflow-x: auto; margin: 14px 0; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+
+  th {
+    text-align: left;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text-3);
+    padding: 0 12px 10px 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  td {
+    padding: 11px 12px 11px 0;
+    color: var(--text-2);
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+
+  td:first-child { color: var(--text-1); font-weight: 500; }
+
+  tr:last-child td { border-bottom: none; }
+
+  /* ── Contact block ──────────────────────────────── */
+
+  .contact-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    font-size: 14px;
+    color: var(--text-2);
+  }
+
+  .contact-card strong {
+    display: block;
+    color: var(--text-1);
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+
+  /* ── Footer ─────────────────────────────────────── */
+
+  .doc-footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px;
+    font-size: 12px;
+    color: var(--text-3);
+  }
+</style>
+
+<div class="page">
+
+  <!-- Header -->
+  <header class="doc-header">
+    <div class="app-icon" aria-hidden="true">
+      <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="3" y="7" width="16" height="2.5" rx="1.25" fill="white" opacity="0.9"/>
+        <rect x="3" y="13" width="12" height="2.5" rx="1.25" fill="white" opacity="0.9"/>
+        <rect x="3" y="19" width="8" height="2.5" rx="1.25" fill="white" opacity="0.9"/>
+        <circle cx="22" cy="20" r="4.5" fill="white" opacity="0.22"/>
+        <path d="M19.5 20.1L21.2 21.8L24.5 18.5" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <div class="header-text">
+      <h1>KanDo — Privacy Policy</h1>
+      <p class="meta">Last updated: July 25, 2026</p>
+    </div>
+  </header>
+
+  <!-- Intro -->
+  <p class="intro">
+    KanDo is built and maintained by an independent developer. This policy describes what data the app accesses, how it is used, and what — if anything — leaves your device.
+    <br><br>
+    The short version: your tasks stay on your device and in your Notion workspace. KanDo has no backend, no analytics, and no advertising.
+  </p>
+
+  <!-- 1. Information the App Accesses -->
+  <div class="section">
+    <p class="eyebrow">On Your Device</p>
+    <h2>Information the App Accesses</h2>
+    <p>KanDo requests access to the following iOS capabilities:</p>
+    <ul>
+      <li><strong>Apple Reminders (EventKit)</strong> — KanDo reads and writes your reminder lists, task titles, notes, due dates, priorities, and completion status. This data is processed entirely on your device and is not sent to any KanDo server.</li>
+      <li><strong>Notifications</strong> — KanDo schedules local notifications to remind you about upcoming and overdue tasks. Notifications are generated on-device; nothing is sent to a push server.</li>
+    </ul>
+    <p>No location, camera, microphone, contacts, or health data is ever accessed.</p>
+  </div>
+
+  <!-- 2. What Is Sent to Notion -->
+  <div class="section">
+    <p class="eyebrow">Notion Sync</p>
+    <h2>Data Sent to Your Notion Workspace</h2>
+    <p>When you connect a Notion account and run a sync, KanDo sends the following reminder fields directly to <strong>your own Notion workspace</strong> via the Notion API:</p>
+    <ul>
+      <li>Task title, notes, due date, priority, and completion status</li>
+      <li>List (bucket) name</li>
+    </ul>
+    <div class="notice">
+      <p>This data goes to Notion under your account credentials. KanDo has no intermediate server that receives, stores, or inspects your task content.</p>
+    </div>
+  </div>
+
+  <!-- 3. Data Stored Locally -->
+  <div class="section">
+    <p class="eyebrow">Storage & Security</p>
+    <h2>Data Stored on Your Device</h2>
+    <ul>
+      <li><strong>Notion access token</strong> — stored in the iOS Keychain, encrypted at rest by the OS.</li>
+      <li><strong>Notion database ID, field mappings, and sync preferences</strong> — stored in iOS UserDefaults on-device.</li>
+    </ul>
+    <p>None of this is transmitted to KanDo or any third party beyond what is described in this policy.</p>
+  </div>
+
+  <!-- 4. OAuth -->
+  <div class="section">
+    <p class="eyebrow">Authentication</p>
+    <h2>Notion OAuth Sign-in</h2>
+    <p>Connecting your Notion account uses OAuth 2.0. Because Notion's OAuth requires a server-side code exchange, KanDo uses a lightweight proxy function hosted on Vercel. This function:</p>
+    <ul>
+      <li>Receives the one-time authorization code issued by Notion</li>
+      <li>Exchanges it for an access token on your behalf</li>
+      <li>Returns the token to your device immediately</li>
+    </ul>
+    <p>The proxy does not log, store, or retain any user data. Its full source code is public at <a href="https://github.com/panosma/remotion-auth" target="_blank" rel="noopener">github.com/panosma/remotion-auth</a>.</p>
+  </div>
+
+  <!-- 5. Third-Party Services -->
+  <div class="section">
+    <p class="eyebrow">Third Parties</p>
+    <h2>Third-Party Services</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Service</th>
+            <th>Purpose</th>
+            <th>Privacy policy</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Notion</td>
+            <td>Task sync destination (your own workspace)</td>
+            <td><a href="https://www.notion.so/privacy" target="_blank" rel="noopener">notion.so/privacy</a></td>
+          </tr>
+          <tr>
+            <td>Apple App Store</td>
+            <td>In-app purchases and subscription management</td>
+            <td><a href="https://www.apple.com/privacy" target="_blank" rel="noopener">apple.com/privacy</a></td>
+          </tr>
+          <tr>
+            <td>Vercel</td>
+            <td>OAuth proxy hosting (no user data retained)</td>
+            <td><a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener">vercel.com/legal/privacy-policy</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- 6. Subscriptions -->
+  <div class="section">
+    <p class="eyebrow">Purchases</p>
+    <h2>Subscriptions & In-App Purchases</h2>
+    <p>In-app purchases and subscriptions are managed entirely by Apple via StoreKit. KanDo never receives, processes, or stores your payment information.</p>
+  </div>
+
+  <!-- 7. Analytics -->
+  <div class="section">
+    <p class="eyebrow">Data Collection</p>
+    <h2>Analytics & Tracking</h2>
+    <p>KanDo does not integrate any analytics SDK, crash reporting service, or advertising network. No device identifiers, usage events, or behavioral data are collected or shared.</p>
+  </div>
+
+  <!-- 8. Children -->
+  <div class="section">
+    <p class="eyebrow">Age</p>
+    <h2>Children's Privacy</h2>
+    <p>KanDo is not directed at children under 13 and does not knowingly collect data from anyone under that age.</p>
+  </div>
+
+  <!-- 9. Changes -->
+  <div class="section">
+    <p class="eyebrow">Updates</p>
+    <h2>Changes to This Policy</h2>
+    <p>If this policy changes materially, the updated version will be posted at this URL with a revised date at the top. Continued use of the app after a change constitutes acceptance of the updated terms.</p>
+  </div>
+
+  <!-- 10. Contact -->
+  <div class="section">
+    <p class="eyebrow">Questions</p>
+    <h2>Contact</h2>
+    <p>If you have questions or concerns about this privacy policy, please reach out via our contact form:</p>
+    <div class="contact-card">
+      <strong>KanDo — Contact Form</strong>
+      <a href="https://guttural-nitrogen-dc3.notion.site/362740c6e125800895f4fc329ba2efea?pvs=105" target="_blank" rel="noopener">Open contact form →</a>
+    </div>
+  </div>
+
+  <footer class="doc-footer">
+    <span>KanDo for iOS</span>
+    <span>Effective July 25, 2026</span>
+  </footer>
+
+</div>
